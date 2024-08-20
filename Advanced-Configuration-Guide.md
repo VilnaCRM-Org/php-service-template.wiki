@@ -4,7 +4,7 @@ Welcome to the Advanced Configuration Guide for the PHP Service template. This g
 
 ### Configuration
 
-The User Service utilizes environment variables for configuration to ensure that sensitive information is not hard-coded into the application. Here are the environment variables you can configure:
+The PHP Service Template utilizes environment variables for configuration to ensure that sensitive information is not hard-coded into the application. Here are the environment variables you can configure:
 - `APP_ENV`: Specifies the environment in which the application is running.
 - `APP_SECRET`: A secret key used for cryptographic purposes, such as generating CSRF tokens or signing cookies.
 - `DB_ROOT_PASSWORD`: The root password for the MySQL database.
@@ -40,7 +40,7 @@ You can use `.env.test` and `.env.prod` to override variables for other environm
 
 ## Configuring Load Tests
 
-The User Service includes a comprehensive suite for load testing its endpoints. The configuration for these tests is defined in a JSON file (`tests/Load/config.json.dist`). Below is a guide on how to configure general settings and specific endpoint settings for load testing.
+The PHP Service Template includes a comprehensive suite for load testing its endpoints. The configuration for these tests is defined in a JSON file (`tests/Load/config.json.dist`). Below is a guide on how to configure general settings and specific endpoint settings for load testing.
 
 ### General Settings
 

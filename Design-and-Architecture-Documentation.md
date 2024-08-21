@@ -12,7 +12,7 @@ Dividing a codebase into bounded contexts allows for better organization and man
 - **Isolation of Complexity:** By isolating complexity within bounded contexts, changes and updates to one part of the system are less likely to have unintended consequences on other parts.
 - **Scalability:** Bounded contexts can be developed, deployed, and scaled independently, allowing teams to work autonomously and efficiently.
 
-Currently, we have 3 bounded contexts in PHP Service Template:
+Currently, we have 3 bounded contexts in the PHP Service Template:
 1. **Shared**: Provides foundational support across the service.
 2. **CompanySubdomain**: Example of bounded context.
 3. **Internal**: Provides health check functionallity.
@@ -42,7 +42,7 @@ Hexagonal Architecture, also known as Ports and Adapters Architecture, is a soft
 
 The key concept of Hexagonal Architecture is the distinction between the application's core business logic and its external interfaces, such as databases, user interfaces, or external services. These external interfaces are represented by ports, which define the contract or interface that the core logic interacts with. Adapters are then used to connect these ports to the external systems, translating between the core's interface and the specific technology used by the external system.
 
-For PHP Serice Template, it means, that the Domain layer in each bounded context, discussed above, stays independent from any external dependencies.
+For the PHP Serice Template, it means, that the Domain layer in each bounded context, discussed above, stays independent from any external dependencies.
 
 ## Command Query Responsibility Segregation (CQRS)
 
@@ -50,7 +50,7 @@ CQRS is a design pattern that separates the responsibilities of handling command
 
 ### How it's implemented
 
-In PHP Service Template, CQRS allows us to encapsulate behavior and reuse it in different scenarios. Commands and Queries have all the needed data for instructions, that were encapsulated, to be completed. After being dispatched, they are automatically processed by corresponding handlers.
+In the PHP Service Template, CQRS allows us to encapsulate behavior and reuse it in different scenarios. Commands and Queries have all the needed data for instructions, that were encapsulated, to be completed. After being dispatched, they are automatically processed by corresponding handlers.
 
 All interfaces related to Commands can be found in `Shared/Domain/Bus/Command`. 
 
@@ -69,7 +69,7 @@ Also, you can find Subscribers for this event in `Internal/HealthCheck/Applicati
 
 ## Architecture Diagram
 
-This is the architecture diagram of PHP Service Template. You can check it yourself by going to [this](http://localhost:8080/workspace/diagrams) **local** URL:
+This is the architecture diagram of the PHP Service Template. You can check it yourself by going to [this](http://localhost:8080/workspace/diagrams) **local** URL:
 
 Also, check [this link](https://structurizr.com/) to learn about the tool we used to create this diagram.
 

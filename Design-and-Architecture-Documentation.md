@@ -60,7 +60,6 @@ Event-driven architecture is a design pattern that emphasizes the use of events 
 ### How it's implemented
 
 In our PHP Service, we leverage Event-Driven Architecture primarily through our health check system. This approach allows us to monitor various components of our service in a decoupled and extensible manner.
-Health Check Event
 The core of our health check system is the HealthCheckEvent. This event is dispatched to trigger health checks across different parts of the system.
 
 We use event subscribers to perform specific health checks when the HealthCheckEvent is dispatched. Each subscriber is responsible for checking a particular aspect of the system. This approach allows us to easily add new health checks without modifying existing code

@@ -11,7 +11,7 @@ Before you begin, ensure you have the following installed on your system:
 
 ### CLI commands
 
- As you will see, we use Make commands to manage the project. Run `make help` after setting up PHP Service Template to see a list of all available commands.
+ As you will see, we use Make commands to manage the project. Run `make help` after setting up the PHP Service Template to see a list of all available commands.
 
 ### Steps
 

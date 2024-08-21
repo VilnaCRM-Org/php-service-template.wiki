@@ -27,7 +27,7 @@ Shared/Domain
 │   └── Event
 └── ValueObject
 ```
-* **Infrastructure:** This layer mainly consists of services used to support the whole application infrastructure, such as Message Buses and utils for them. Also, some additional tools can be used for configuration, such as custom Retry Strategies for Message busses, or to override existing solutions, like custom database types.
+* **Infrastructure:** This layer mainly consists of services used to support the whole application infrastructure. 
 ```bash
 Shared/Infrastructure
 ├── Bus
@@ -41,7 +41,7 @@ Shared/Infrastructure
 
 ### Internal
 
-The Internal context encapsulates all functionality related to user management within the service. It is comprehensive, covering aspects from user creation to authentication.
+The Internal context in our PHP Service Template encapsulates crucial functionality related to system health monitoring and maintenance. It provides comprehensive tools for ensuring the proper functioning of various service components.
 
 * **Application:** This layer consists of classes, responsible for handling requests, such as HTTP Request Controllers, and classes, that encapsulate behavior, such as Event Subscribers.
 ```bash
@@ -49,7 +49,7 @@ Internal/HealthCheck/Application
 ├── Controller
 └── EventSub
 ```
-* **Domain:** This layer consists of Value Objects, Aggregates, and Events, which represent everything related to business logic in the Internal bounded context.
+* **Domain:** This layer consists of Value Objects, and Events, which represent everything related to business logic in the Internal bounded context.
 ```bash
 Internal/HealthCheck/Domain
 ├── Event
@@ -61,6 +61,7 @@ Internal/HealthCheck/Domain
 Internal/HealthCheck/Infrastructure
 └── Factory
 ```
+
 ### CompanySubdomain
 Provides an example of bounded context.
 
@@ -70,7 +71,7 @@ Deptrac is an architecture static analysis tool designed for PHP projects. It he
 
 In the context of the PHP Service Template, Deptrac is configured to enforce architectural constraints across different parts of the application, ensuring a clean separation of concerns and adherence to the project's architectural design.
 
-[Here](https://github.com/VilnaCRM-Org/php-service-template/blob/main/deptrac.yaml) you can find our Deptrac config, which will help you to see out code structure comprehensively.
+[Here](https://github.com/VilnaCRM-Org/php-service-template/blob/main/deptrac.yaml) you can find our Deptrac config, which will help you to see our code structure comprehensively.
 
 Locally, you can run `make deptrac` command to see the result of the Deptrac execution, and [here](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/deptrac.yml) you can find results of last execution in GitHub CI.
 

@@ -10,11 +10,11 @@ The PHP Service Template utilizes environment variables for configuration to ens
 - `DB_ROOT_PASSWORD`: The root password for the MySQL database.
 - `DB_NAME`: The name of the PostgreSQL database.
 - `DB_PORT`: The port on which the PostgreSQL database is running.
-- `DATABASE_URL`: The URL for connecting to the PostgreSQL database, including the username, password, host, port, and database name.
+- `DB_URL`: The URL for connecting to the PostgreSQL database, including the username, password, host, port, and database name.
 - `STRUCTURIZR_PORT`: The port on which Structurizr is running.
 - `LOCALSTACK_PORT`: The port on which Localstack is running.
 - `MESSENGER_TRANSPORT_DSN`: The DSN (Data Source Name) for the messenger transport, configured to use Amazon SQS via Localstack. 
-- `EMAIL_QUEUE_NAME`: The name of the queue that used for `MESSENGER_TRANSPORT_DSN`
+- `EMAIL_QUEUE_NAME`: The name of the queue used for `MESSENGER_TRANSPORT_DSN`
 - `AWS_SQS_VERSION`: The version of AWS SQS to use.
 - `AWS_SQS_REGION`: The AWS region for SQS.
 - `AWS_SQS_ENDPOINT_BASE`: The base endpoint for SQS.

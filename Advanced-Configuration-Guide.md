@@ -7,7 +7,7 @@ Welcome to the Advanced Configuration Guide for the PHP Service template. This g
 The PHP Service Template utilizes environment variables for configuration to ensure that sensitive information is not hard-coded into the application. Here are the environment variables you can configure:
 - `APP_ENV`: Specifies the environment in which the application is running.
 - `APP_SECRET`: A secret key used for cryptographic purposes, such as generating CSRF tokens or signing cookies.
-- `DB_ROOT_PASSWORD`: The root password for the MySQL database.
+- `DB_PASSWORD`: The root password for the MySQL database.
 - `DB_NAME`: The name of the PostgreSQL database.
 - `DB_PORT`: The port on which the PostgreSQL database is running.
 - `DB_URL`: The URL for connecting to the PostgreSQL database, including the username, password, host, port, and database name.

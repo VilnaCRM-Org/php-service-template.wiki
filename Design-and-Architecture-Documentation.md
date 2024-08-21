@@ -12,9 +12,10 @@ Dividing a codebase into bounded contexts allows for better organization and man
 - **Isolation of Complexity:** By isolating complexity within bounded contexts, changes and updates to one part of the system are less likely to have unintended consequences on other parts.
 - **Scalability:** Bounded contexts can be developed, deployed, and scaled independently, allowing teams to work autonomously and efficiently.
 
-Currently, we have 2 bounded contexts in PHP Service Template:
+Currently, we have 3 bounded contexts in PHP Service Template:
 1. **Shared**: Provides foundational support across the service.
 2. **CompanySubdomain**: Example of bounded context.
+3. **Internal**: Provides health check functionallity.
 
 ### Having a predictable structure for each bounded context:
 

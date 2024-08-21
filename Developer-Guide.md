@@ -76,5 +76,3 @@ In the context of the PHP Service Template, Deptrac is configured to enforce arc
 Locally, you can run `make deptrac` command to see the result of the Deptrac execution, and [here](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/deptrac.yml) you can find results of last execution in GitHub CI.
 
 Learn more about [Deptrac](https://qossmic.github.io/deptrac/), and how to [configure it](https://qossmic.github.io/deptrac/#configuration).
-
-Learn more about Operational Documentation|Operational-Documentation.

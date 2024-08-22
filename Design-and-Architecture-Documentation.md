@@ -76,3 +76,6 @@ Also, check [this link](https://structurizr.com/) to learn about the tool we use
 ![structurizr-1-Components_All](https://github.com/user-attachments/assets/df885cc5-8e33-42f6-9b3b-827abf7686fc)
 
 [Here](https://github.com/CodelyTV/php-ddd-example) you can check another implementation of the principles mentioned above.
+
+
+Learn more about [[Developer Guide|Developer-Guide]].

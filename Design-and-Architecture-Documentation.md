@@ -77,5 +77,4 @@ Also, check [this link](https://structurizr.com/) to learn about the tool we use
 
 [Here](https://github.com/CodelyTV/php-ddd-example) you can check another implementation of the principles mentioned above.
 
-
-Learn more about [[Developer Guide|Developer-Guide]].
+Learn more about endpoints in [API Endpoints](https://github.com/VilnaCRM-Org/php-service-template/wiki/API-Endpoints)

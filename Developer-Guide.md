@@ -4,7 +4,7 @@ Welcome to the developer guide for the PHP Service Template. This guide aims to 
 
 The PHP Service Template repository is structured to support a modern PHP microservice architecture, utilizing Hexagonal Architecture and DDD principles. 
 
-There are 3 bounded contexts in PHP Service Template:
+There are 3 bounded contexts in the PHP Service Template:
 
 ### Shared
 
@@ -61,9 +61,6 @@ Internal/HealthCheck/Domain
 Internal/HealthCheck/Infrastructure
 └── Factory
 ```
-
-### CompanySubdomain
-Provides an example of bounded context.
 
 ### Deptrac
 

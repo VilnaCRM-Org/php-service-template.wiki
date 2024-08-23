@@ -28,7 +28,7 @@ Run `make unit-tests` to execute unit tests.
 
 ## Integration Testing
 
-Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/tests.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
+Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/tests.yml) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
 
 Integration tests assess the interaction between different parts of the application, such as database access and external services, to ensure they work together as expected. These tests are crucial for identifying issues that may not be visible through unit testing alone.
 
@@ -52,7 +52,7 @@ Run `make integration-tests` to execute the integration tests. This command ensu
 
 Mutation testing is a rigorous approach to testing that involves making small, deliberate modifications to our code (mutants) to verify that our tests can detect these changes. This method helps in evaluating the quality and effectiveness of our test suites.
 
-We have **0** escaped and uncovered mutants in the PHP Service Template. You can check [this](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/infection.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Mutation test execution.
+We have **0** escaped and uncovered mutants in the PHP Service Template. You can check [this](https://github.com/VilnaCRM-Org/php-service-template/actions/workflows/infection.yml) GitHub CI workflow to see the results of the latest Mutation test execution.
 
 ### Tools
 

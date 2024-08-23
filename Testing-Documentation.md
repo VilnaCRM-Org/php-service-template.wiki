@@ -88,8 +88,8 @@ There is a wide range of customizable options, starting with a global setting fo
 
 ```bash
     "apiHost":"localhost",
-    "apiPort":"8081",
-    "delayBetweenScenarios":30
+    "apiPort":"80",
+    "delayBetweenScenarios":60
 ```
 
 Also, you can customize plenty of options for each separate script, and even for each load type. Here is an example:

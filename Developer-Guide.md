@@ -74,4 +74,5 @@ Locally, you can run `make deptrac` command to see the result of the Deptrac exe
 
 Learn more about [Deptrac](https://qossmic.github.io/deptrac/), and how to [configure it](https://qossmic.github.io/deptrac/#configuration).
 
-Learn more about [[Operational Documentation|Operational-Documentation]].
+
+Learn more about [[Security Documentation|Security-Documentation]].

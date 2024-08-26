@@ -31,6 +31,15 @@ The PHP Service Template is built on several key design principles:
 - **Environment Consistency**: Solves the "it works on my machine" problem by providing a Docker-based setup that ensures consistency across development, testing, and production environments.
 - **Workflow Simplification**: Offers a set of make commands that simplify common development tasks, reducing the learning curve for new team members.
 
+
+## Key Features
+
+- **Health Check Endpoint**: A dedicated endpoint for monitoring the service's status and dependencies.
+- **Convenient CLI Commands**: Easy-to-use `make` commands for common development tasks.
+- **API Documentation as Code**: OpenAPI/Swagger documentation integrated directly into the codebase.
+- **Comprehensive CI Checks**: Robust Continuous Integration (CI) checks to ensure code quality and adherence to best practices throughout the development lifecycle.
+- **Local Git Hooks**: Pre-commit hooks to maintain code standards before committing changes.
+
 ## Code Quality
 
 To maintain a high standard of code quality, the PHP Service Template includes:

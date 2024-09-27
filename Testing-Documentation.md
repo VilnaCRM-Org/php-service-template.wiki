@@ -163,6 +163,32 @@ By default, all load types will be executed, but you can disable some of them by
 ```
 After the load test execution, you'll find `.html` reports in a `/tests/Load/loadTestsResults` folder.
 
+### Running Load Tests in AWS
+
+This template supports running load tests on AWS to evaluate the performance of your application under various conditions. You can automate this process using a custom bash script that provisions an EC2 instance, attaches an IAM role, creates an S3 bucket for storing the results, and executes the load tests.
+
+Steps for Running AWS Load Tests
+
+1. **Configure AWS CLI**:
+   Before you can interact with AWS, you'll need to [configure the AWS CLI](https://docs.aws.amazon.com/cli/v1/userguide/cli-chap-configure.html) with your credentials. Run the following command and provide your AWS Access Key, Secret Access Key.
+
+2. **Provisioning EC2 Instance**:
+   The `make aws-load-tests` command provisions a new EC2 instance with the necessary configuration, including security groups and IAM roles, to ensure the secure and efficient operation of your load tests.
+
+3. **Executing Load Tests**:
+   Once the EC2 instance is up, the predefined load tests are executed, simulating real-world conditions and workloads on your application.
+
+4. **Saving Results to S3**:
+   The results of the load tests are automatically uploaded to an S3 bucket for review and analysis.
+
+5. **Scaling and Flexibility**:
+   This approach allows you to scale the infrastructure to suit different performance testing needs, giving insights into how your service performs in a cloud-based, production-like environment.
+
+Cleanup AWS Infrastructure
+
+After the load tests have been completed, it's important to clean up the AWS resources.
+The `make aws-cleanup` command automates the process of tearing down the EC2 instance, security groups, and other related AWS resources.
+
 ## End-to-End (E2E) Testing
 
 End-to-end (E2E) testing is a critical phase in the application development lifecycle, aimed at simulating real user scenarios to ensure the system meets external requirements and behaves as expected across the entire application. This type of testing validates the integrated components of the application in a production-like environment, from the user interface down to the database operations and network communications.

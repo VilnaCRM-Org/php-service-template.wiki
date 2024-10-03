@@ -18,6 +18,20 @@ To ensure our PHP Service Template is optimized for high performance, we conduct
 - **Database:** PostgreSQL 16
 - **Load Testing Tools:** Grafana K6
 
+## Running Load Tests in AWS
+
+For detailed steps on how to configure and run AWS load tests, refer to the [Testing Documentation](https://github.com/VilnaCRM-Org/php-service-template/wiki/Testing-Documentation#steps-for-running-aws-load-tests) on our GitHub Wiki. Below is a quick summary and some additional context to help you get started:
+
+### Steps Summary:
+1. **AWS CLI Configuration**: Ensure that your AWS CLI is configured with the proper credentials and region settings. Follow the [AWS CLI setup guide](https://docs.aws.amazon.com/cli/v1/userguide/cli-chap-configure.html).
+2. **Provision AWS Resources**: Run `make aws-load-tests` to automatically provision an EC2 instance, configure the necessary IAM roles, and create an S3 bucket for results storage.
+3. **Run Load Tests**: Execute predefined load tests by customizing environment variables for your project needs. You can configure the AWS region, instance type, and other parameters using CLI environment variables such as `REGION`, `AMI_ID`, `INSTANCE_TYPE`, etc.
+4. **Review Results**: After the tests, the results will be automatically saved to an S3 bucket for analysis.
+![image](https://github.com/user-attachments/assets/8539fe48-8b08-4a88-a955-7fe5f8262892)
+
+### Cleanup:
+Once the tests are done, run `make aws-load-tests-cleanup` to automatically terminate the EC2 instance and clean up all related AWS resources.
+
 ## Benchmarks 
 
 Here you will find the results of load tests for each PHP Service Template endpoint, with a graph, that shows how execution parameters were changing over time for different load scenarios. Also, the metric for Smoke testing will be provided, alongside a table, that will show the most important of them.

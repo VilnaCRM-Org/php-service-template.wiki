@@ -62,7 +62,6 @@ Before you begin, ensure you have the following installed on your system:
     If something goes wrong, try executing this sequence of commands:
 
    ```bash
-   make fix-perms
    make cache-clear
    make install
    make doctrine-migrations-migrate

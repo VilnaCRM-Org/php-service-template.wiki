@@ -187,6 +187,12 @@ To configure the AWS load testing, pass options through the CLI command to defin
 - `-b BRANCH_NAME`: Sets the branch name for the project (e.g., `main`)
 - `-s SECURITY_GROUP_NAME`: Defines the name of the security group to be used for the EC2 instance (e.g., `LoadTestSecurityGroup`)
 
+To run a load test with explicit values for each option, you can use the following command:
+
+```bash
+make aws-load-tests REGION=us-east-1 AMI_ID=ami-0e86e20dae9224db8 INSTANCE_TYPE=t2.micro INSTANCE_TAG=LoadTestInstance ROLE_NAME=EC2S3WriteAccessRole BRANCH_NAME=main SECURITY_GROUP_NAME=LoadTestSecurityGroup
+```
+
 #### 4. **Executing Load Tests**:
    Once the EC2 instance is up, the predefined load tests are executed, simulating real-world conditions and workloads on your application.
 

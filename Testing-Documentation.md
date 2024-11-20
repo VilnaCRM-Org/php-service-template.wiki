@@ -192,6 +192,15 @@ To run a load test with explicit values for each option, you can use the followi
 ```bash
 make aws-load-tests REGION=us-east-1 AMI_ID=ami-0e86e20dae9224db8 INSTANCE_TYPE=t2.micro INSTANCE_TAG=LoadTestInstance ROLE_NAME=EC2S3WriteAccessRole BRANCH_NAME=main SECURITY_GROUP_NAME=LoadTestSecurityGroup
 ```
+Also, you can modify only one or several parameters while keeping the others at their default values. For example:
+
+```bash
+make aws-load-tests REGION=us-west-1
+```
+
+In this case:
+- The `REGION` will be set to `us-west-1`.
+- All other parameters (e.g., `AMI_ID`, `INSTANCE_TYPE`) will use their default values as described above.
 
 #### 4. **Executing Load Tests**:
    Once the EC2 instance is up, the predefined load tests are executed, simulating real-world conditions and workloads on your application.
